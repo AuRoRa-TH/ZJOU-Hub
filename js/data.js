@@ -1935,6 +1935,32 @@ const COURSE_SUBJECTS = [
         ]
       }
     ]
+  },
+  {
+    id: "modern-history",
+    name: "近代史",
+    title: "《近代史》",
+    icon: "📜",
+    type: "通识核心必修课",
+    description: "涵盖《中国近现代史纲要》（近代史）期末复习多选题库PDF文档（共173题，含选项与参考答案标注）。",
+    papers: [
+      {
+        id: "modern-history-001",
+        title: "中国近现代史纲要（近代史）多选题题库（多选.pdf）",
+        tag: "多选题库",
+        year: "近代史",
+        fileType: "pdf",
+        fileSize: "431 KB",
+        description: "源文件：多选.pdf。共13页173道多选题，涵盖舟山战役与蚂蚁岛精神、鸦片战争至辛亥革命、五四运动、土地革命、抗日战争、解放战争及中共二十大等核心考点，附选项加粗/划线答案标注。",
+        contributor: "浙海大学子",
+        updateTime: "2026-12-25",
+        localUrl: "js/Subjects-Resources/近代史/多选.pdf",
+        links: [
+          { platform: "本地 PDF 原件直阅 / 下载", url: "js/Subjects-Resources/近代史/多选.pdf", isDirect: true },
+          { platform: "GitHub 仓库源文件", url: "https://github.com/AuRoRa-TH/ZJOU-Hub/blob/main/js/Subjects-Resources/近代史/多选.pdf", isDirect: true }
+        ]
+      }
+    ]
   }
 ];
 
